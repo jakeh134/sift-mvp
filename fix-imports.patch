@@ -1,0 +1,20 @@
+--- a/src/config/supabase.ts
++++ b/src/config/supabase.ts
+@@ -1,5 +1,5 @@
+ import { createClient, SupabaseClient } from '@supabase/supabase-js';
+-import dotenv from 'dotenv';
++import * as dotenv from 'dotenv';
+ 
+ // Load environment variables
+ dotenv.config();
+--- a/src/utils/aiErrorHandler.ts
++++ b/src/utils/aiErrorHandler.ts
+@@ -6,7 +6,7 @@
+  * comprehensive audit trails for developers.
+  */
+ 
+-import winston from 'winston';
++import * as winston from 'winston';
+ import { LegalErrorContext, AuditLogEntry } from '../types/twelvelabs.types';
+ 
+ // Legal-friendly error messages
